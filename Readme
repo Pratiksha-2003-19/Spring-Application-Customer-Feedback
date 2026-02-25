@@ -1,0 +1,8 @@
+*Here I Created a default Admin user to do CRUD Operations 
+ So Use the Following username and password for the admin Controls
+ Username: admin  Password: admin
+
+*Multiple User can be created by registering and then login
+
+*Here I have used my default Database so if needed then create a database and change the application.properties 
+ in order to execute the program efficiently.
